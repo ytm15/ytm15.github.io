@@ -901,6 +901,7 @@ ${pinnedCMBadge}
 <span class="comment-count">${(WATCH_FORMAT_LIKE_COUNTS_expflag == "true") ? new Intl.NumberFormat('en-US', {notation: "compact",compactDisplay: "short"}).format(cmReplyCount) : cmReplyCount}</span>
 </div>${optionsCommentIcon}
 </div>
+</div>
 `;
     commentCont.querySelector("#cm-icon-reply").querySelector("button").onclick = function(){
       commentMediaSource = "?v=" + cmSource;
@@ -2023,6 +2024,20 @@ const headerBar = document.querySelector("ytm15-header-bar");
 
 const pageCont = document.querySelector('.page-container');
 
+msgAvailable = true;
+msgCont = `Regarding Rapid YT-API, due to financial issues, the plan used for this API has been switched to the free one, so expect a rate limit in places that use this until I can switch the plan back to Pro, which will be in about a week or 2 -Yacine (YTm15 dev)`;
+
+function renderMsg(content){
+    const ytm15Msg = document.createElement("div");
+    ytm15Msg.classList.add("ytm15-message");
+    ytm15Msg.innerHTML = `<div class="ytm15-message-content"><div class="msg-text">${content}</div></div>`;
+    pageCont.insertAdjacentElement('beforebegin', ytm15Msg);
+};
+
+if (msgAvailable) {
+    renderMsg(msgCont);
+};
+
 metaColorChange();
 
 if (WEB_ENABLE_PIVOT_BAR_expflag == "true" && window.location.pathname.split("/").slice(3, 4)[0] !== "settings.html" && window.location.pathname.split("/").slice(3, 4)[0] !== "settings" && window.location.pathname.split("/").slice(2, 3)[0] !== "settings.html" && window.location.pathname.split("/").slice(2, 3)[0] !== "settings") {
@@ -2837,4 +2852,3 @@ function openMenu() {
     n1.classList.add("hamburger-submenu-show");
 
 }
-

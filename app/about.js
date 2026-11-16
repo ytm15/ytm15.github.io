@@ -878,6 +878,9 @@ Yacine-Book, 7 Oct 2026:
 -Merged cors2 into main YTm15
 
 - END OF PR CHANGELOG -
+
+16 Nov 2026:
+-Added a small notice regarding Rapid YT-API
     </div>
     </div>
     </div>
