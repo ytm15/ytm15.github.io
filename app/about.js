@@ -881,6 +881,9 @@ Yacine-Book, 7 Oct 2026:
 
 16 Nov 2026:
 -Added a small notice regarding Rapid YT-API
+
+05 Dec 2026:
+-Modified the RapidAPI error notice
     </div>
     </div>
     </div>

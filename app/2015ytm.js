@@ -2025,7 +2025,7 @@ const headerBar = document.querySelector("ytm15-header-bar");
 const pageCont = document.querySelector('.page-container');
 
 msgAvailable = true;
-msgCont = `Regarding Rapid YT-API, due to financial issues, the plan used for this API has been switched to the free one, so expect a rate limit in places that use this until I can switch the plan back to Pro, which will be in about a week or 2 -Yacine (YTm15 dev)`;
+msgCont = /* `Regarding Rapid YT-API, due to financial issues, the plan used for this API has been switched to the free one, so expect a rate limit in places that use this until I can switch the plan back to Pro, which will be in about a week or 2 -Yacine (YTm15 dev)` */ `We're currently having authorization and financial issues with RapidAPI and YT-API, so certain parts of YTm15 may not work. I apologize for the inconvenience and will try to fix this as soon as possible -Yacine (YTm15 dev)`;
 
 function renderMsg(content){
     const ytm15Msg = document.createElement("div");
